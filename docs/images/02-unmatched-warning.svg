@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <!-- App background -->
+  <rect width="960" height="560" fill="#F6F2E9"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="180" height="560" fill="#EFE9DD"/>
+  <line x1="180" y1="0" x2="180" y2="560" stroke="#D6CDBE" stroke-width="1"/>
+  <text x="18" y="34" font-size="16" font-weight="700" fill="#24201A">AgentCompGUI</text>
+  <text x="18" y="52" font-size="11" fill="#6C6356">Local log comparator</text>
+  <line x1="16" y1="66" x2="164" y2="66" stroke="#D6CDBE" stroke-width="1"/>
+
+  <text x="24" y="96" font-size="13" fill="#6C6356">⊞  Dashboard</text>
+  <text x="24" y="131" font-size="13" fill="#6C6356">⇄  Runs / Sessions</text>
+  <rect x="10" y="145" width="160" height="32" rx="6" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="24" y="166" font-size="13" font-weight="600" fill="#24201A">◔  Analytics</text>
+  <text x="24" y="198" font-size="13" fill="#6C6356">☰  Prompts</text>
+  <text x="24" y="230" font-size="13" fill="#6C6356">?  How-To</text>
+  <text x="24" y="262" font-size="13" fill="#6C6356">⚙  Settings</text>
+
+  <!-- Main Content -->
+  <rect x="196" y="14" width="748" height="38" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="212" y="38" font-size="13" font-weight="700" fill="#24201A">View:</text>
+  <text x="256" y="38" font-size="12" fill="#24201A">◉ My comparison    ○ All testers</text>
+  <text x="480" y="38" font-size="12" fill="#6C6356">Comparison: alex · slotbook-v1 · 2026-12-02 ▾</text>
+
+  <!-- Summary Tiles -->
+  <!-- Antigravity Tile -->
+  <rect x="196" y="64" width="366" height="224" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <circle cx="220" cy="88" r="12" fill="#E4EDFA" stroke="#2C5FA8" stroke-width="1.5"/>
+  <text x="215" y="93" font-size="12" font-weight="700" fill="#2C5FA8">A</text>
+  <text x="240" y="93" font-size="16" font-weight="700" fill="#24201A">Antigravity</text>
+
+  <text x="212" y="120" font-size="12" fill="#24201A">Model: gemini-4-neon-medium</text>
+  <text x="212" y="142" font-size="12" fill="#24201A">Total input (fresh + cached + cache write): not reported</text>
+  <rect x="514" y="130" width="36" height="16" rx="8" fill="#E1F4E8"/>
+  <text x="521" y="142" font-size="10" font-weight="600" fill="#26804E">auto</text>
+
+  <text x="212" y="164" font-size="12" fill="#24201A">Total output: not reported</text>
+  <rect x="364" y="152" width="36" height="16" rx="8" fill="#E1F4E8"/>
+  <text x="371" y="164" font-size="10" font-weight="600" fill="#26804E">auto</text>
+
+  <text x="212" y="186" font-size="12" fill="#24201A">Subagent tokens: 0</text>
+  <text x="212" y="208" font-size="12" fill="#24201A">Peak context used / window: not reported / 1000000</text>
+  <text x="212" y="230" font-size="12" fill="#24201A">Prompts: 0</text>
+
+  <rect x="210" y="242" width="338" height="34" rx="5" fill="#FDF1D6" stroke="#DAB868"/>
+  <text x="218" y="257" font-size="10.5" font-weight="600" fill="#A8660C">⚠ 4 prompt(s) did not match the prompt set; their usage</text>
+  <text x="218" y="270" font-size="10.5" font-weight="600" fill="#A8660C">is NOT included in any step total</text>
+
+  <!-- Claude Code Tile -->
+  <rect x="578" y="64" width="366" height="224" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <circle cx="602" cy="88" r="12" fill="#FAEAE4" stroke="#C65D3B" stroke-width="1.5"/>
+  <text x="597" y="93" font-size="12" font-weight="700" fill="#C65D3B">C</text>
+  <text x="622" y="93" font-size="16" font-weight="700" fill="#24201A">Claude Code</text>
+
+  <text x="594" y="120" font-size="12" fill="#24201A">Model: claude-opus-5-5</text>
+  <text x="594" y="142" font-size="12" fill="#24201A">Total input (fresh + cached + cache write): not reported</text>
+  <rect x="896" y="130" width="36" height="16" rx="8" fill="#E1F4E8"/>
+  <text x="903" y="142" font-size="10" font-weight="600" fill="#26804E">auto</text>
+
+  <text x="594" y="164" font-size="12" fill="#24201A">Total output: not reported</text>
+  <rect x="746" y="152" width="36" height="16" rx="8" fill="#E1F4E8"/>
+  <text x="753" y="164" font-size="10" font-weight="600" fill="#26804E">auto</text>
+
+  <text x="594" y="186" font-size="12" fill="#24201A">Subagent tokens: 0</text>
+  <text x="594" y="208" font-size="12" fill="#24201A">Peak context used / window: not reported / 1000000</text>
+  <text x="594" y="230" font-size="12" fill="#24201A">Prompts: 0</text>
+
+  <rect x="592" y="242" width="338" height="34" rx="5" fill="#FDF1D6" stroke="#DAB868"/>
+  <text x="600" y="257" font-size="10.5" font-weight="600" fill="#A8660C">⚠ 5 prompt(s) did not match the prompt set; their usage</text>
+  <text x="600" y="270" font-size="10.5" font-weight="600" fill="#A8660C">is NOT included in any step total</text>
+
+  <!-- Empty Charts / Table Area -->
+  <rect x="196" y="302" width="748" height="240" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="212" y="328" font-size="13" font-weight="700" fill="#24201A">Per-prompt table &amp; charts</text>
+  <rect x="212" y="344" width="716" height="180" rx="6" fill="#F1ECE1" stroke="#D6CDBE" stroke-dasharray="5,4"/>
+  <text x="570" y="422" text-anchor="middle" font-size="14" font-weight="700" fill="#A8660C">No chart bars or table rows rendered (Prompts: 0)</text>
+  <text x="570" y="446" text-anchor="middle" font-size="12" fill="#6C6356">Because neither session's prompts matched prompts.toml, all token usage was dropped.</text>
+  <text x="570" y="468" text-anchor="middle" font-size="12" fill="#2C5FA8">Use "Paste numbers instead" → "session totals only" in Runs / Sessions to compare totals.</text>
+</svg>

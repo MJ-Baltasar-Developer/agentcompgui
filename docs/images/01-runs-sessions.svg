@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <!-- App background -->
+  <rect width="960" height="560" fill="#F6F2E9"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="180" height="560" fill="#EFE9DD"/>
+  <line x1="180" y1="0" x2="180" y2="560" stroke="#D6CDBE" stroke-width="1"/>
+  <text x="18" y="34" font-size="16" font-weight="700" fill="#24201A">AgentCompGUI</text>
+  <text x="18" y="52" font-size="11" fill="#6C6356">Local log comparator</text>
+  <line x1="16" y1="66" x2="164" y2="66" stroke="#D6CDBE" stroke-width="1"/>
+
+  <!-- Nav items -->
+  <text x="24" y="96" font-size="13" fill="#6C6356">⊞  Dashboard</text>
+  <rect x="10" y="110" width="160" height="32" rx="6" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="24" y="131" font-size="13" font-weight="600" fill="#24201A">⇄  Runs / Sessions</text>
+  <text x="24" y="166" font-size="13" fill="#6C6356">◔  Analytics</text>
+  <text x="24" y="198" font-size="13" fill="#6C6356">☰  Prompts</text>
+  <text x="24" y="230" font-size="13" fill="#6C6356">?  How-To</text>
+  <text x="24" y="262" font-size="13" fill="#6C6356">⚙  Settings</text>
+
+  <!-- Main Content -->
+  <!-- Top Banner -->
+  <rect x="196" y="14" width="748" height="36" rx="6" fill="#FAECC6" stroke="#DAB868"/>
+  <text x="210" y="37" font-size="11.5" fill="#24201A">⚠ Run Antigravity on "Gemini 4 Neon / Hydrogen – Medium" and Claude Code on "Claude Opus 5.5 / Sonnet 5.5 – Medium".</text>
+
+  <!-- Header card -->
+  <rect x="196" y="62" width="748" height="46" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="212" y="91" font-size="17" font-weight="700" fill="#24201A">Runs &amp; Sessions</text>
+  <text x="366" y="90" font-size="12" fill="#6C6356">Tester name:</text>
+  <rect x="444" y="73" width="140" height="24" rx="4" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="452" y="89" font-size="12" fill="#24201A">alex</text>
+  <rect x="600" y="73" width="130" height="24" rx="5" fill="#F1ECE1" stroke="#B8AD9C"/>
+  <text x="612" y="89" font-size="12" fill="#24201A">↻ Refresh sessions</text>
+
+  <!-- Dual Agent Panels -->
+  <!-- Left Panel: Antigravity -->
+  <rect x="196" y="120" width="366" height="324" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <circle cx="222" cy="146" r="14" fill="#E4EDFA" stroke="#2C5FA8" stroke-width="1.5"/>
+  <text x="215" y="151" font-size="13" font-weight="700" fill="#2C5FA8">A</text>
+  <text x="244" y="144" font-size="15" font-weight="700" fill="#24201A">Antigravity</text>
+  <text x="244" y="159" font-size="10.5" fill="#6C6356">Target: Gemini 4 Neon · Medium</text>
+  <rect x="424" y="134" width="60" height="20" rx="10" fill="#E1F4E8"/>
+  <text x="433" y="148" font-size="10.5" font-weight="600" fill="#26804E">Selected</text>
+  <rect x="490" y="134" width="62" height="20" rx="10" fill="#E4EDFA"/>
+  <text x="498" y="148" font-size="10.5" font-weight="600" fill="#2C5FA8">3 sessions</text>
+
+  <!-- Antigravity Session List -->
+  <rect x="210" y="176" width="338" height="68" rx="6" fill="#E4EDFA" stroke="#2C5FA8" stroke-width="1.5"/>
+  <text x="220" y="196" font-size="12" font-weight="700" fill="#24201A">Fix auth middleware bug</text>
+  <text x="220" y="214" font-size="11" fill="#6C6356">"Check why JWT refresh fails when..."</text>
+  <text x="220" y="232" font-size="10.5" fill="#2C5FA8">2026-12-01 18:10 · (~4 prompts)</text>
+
+  <rect x="210" y="254" width="338" height="68" rx="6" fill="#F1ECE1" stroke="#D6CDBE"/>
+  <text x="220" y="274" font-size="12" font-weight="600" fill="#24201A">SlotBook mini project</text>
+  <text x="220" y="292" font-size="11" fill="#6C6356">"SlotBook step 1 of 7. Create a new..."</text>
+  <text x="220" y="310" font-size="10.5" fill="#6C6356">2026-11-30 14:22 · (~7 prompts)</text>
+
+  <rect x="210" y="332" width="338" height="68" rx="6" fill="#F1ECE1" stroke="#D6CDBE"/>
+  <text x="220" y="352" font-size="12" font-weight="600" fill="#24201A">CSS grid alignment check</text>
+  <text x="220" y="370" font-size="11" fill="#6C6356">"Why is the sidebar overflowing on..."</text>
+  <text x="220" y="388" font-size="10.5" fill="#6C6356">2026-11-29 09:45 · (~2 prompts)</text>
+
+  <!-- Right Panel: Claude Code -->
+  <rect x="578" y="120" width="366" height="324" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <circle cx="604" cy="146" r="14" fill="#FAEAE4" stroke="#C65D3B" stroke-width="1.5"/>
+  <text x="598" y="151" font-size="13" font-weight="700" fill="#C65D3B">C</text>
+  <text x="626" y="144" font-size="15" font-weight="700" fill="#24201A">Claude Code</text>
+  <text x="626" y="159" font-size="10.5" fill="#6C6356">Target: Claude Opus 5.5 · Medium</text>
+  <rect x="806" y="134" width="60" height="20" rx="10" fill="#E1F4E8"/>
+  <text x="815" y="148" font-size="10.5" font-weight="600" fill="#26804E">Selected</text>
+  <rect x="872" y="134" width="62" height="20" rx="10" fill="#FAEAE4"/>
+  <text x="880" y="148" font-size="10.5" font-weight="600" fill="#C65D3B">4 sessions</text>
+
+  <!-- Claude Session List -->
+  <rect x="592" y="176" width="338" height="68" rx="6" fill="#FAEAE4" stroke="#C65D3B" stroke-width="1.5"/>
+  <text x="602" y="196" font-size="12" font-weight="700" fill="#24201A">Refactor SQLite store</text>
+  <text x="602" y="214" font-size="11" fill="#6C6356">"Split store.rs into read and write..."</text>
+  <text x="602" y="232" font-size="10.5" fill="#C65D3B">2026-12-02 10:05 · (~5 prompts)</text>
+
+  <rect x="592" y="254" width="338" height="68" rx="6" fill="#F1ECE1" stroke="#D6CDBE"/>
+  <text x="602" y="274" font-size="12" font-weight="600" fill="#24201A">SlotBook mini project</text>
+  <text x="602" y="292" font-size="11" fill="#6C6356">"SlotBook step 1 of 7. Create a new..."</text>
+  <text x="602" y="310" font-size="10.5" fill="#6C6356">2026-11-30 15:02 · (~7 prompts)</text>
+
+  <rect x="592" y="332" width="338" height="68" rx="6" fill="#F1ECE1" stroke="#D6CDBE"/>
+  <text x="602" y="352" font-size="12" font-weight="600" fill="#24201A">Unit tests for parser</text>
+  <text x="602" y="370" font-size="11" fill="#6C6356">"Add edge-case tests for malformed..."</text>
+  <text x="602" y="388" font-size="10.5" fill="#6C6356">2026-11-28 16:40 · (~3 prompts)</text>
+
+  <!-- Create Comparison Card -->
+  <rect x="196" y="456" width="748" height="86" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="212" y="486" font-size="12" font-weight="700" fill="#6C6356">Prompt set:</text>
+  <rect x="286" y="469" width="230" height="26" rx="4" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="296" y="486" font-size="12" fill="#24201A">SlotBook mini project (slotbook-v1) ▾</text>
+
+  <rect x="528" y="469" width="158" height="26" rx="5" fill="#2C5FA8"/>
+  <text x="542" y="486" font-size="12" font-weight="600" fill="#FFFFFF">＋ Create comparison</text>
+
+  <rect x="698" y="469" width="230" height="26" rx="5" fill="#F1ECE1" stroke="#B8AD9C"/>
+  <text x="710" y="486" font-size="12" fill="#24201A">New empty comparison (paste only)</text>
+
+  <text x="212" y="522" font-size="11.5" fill="#6C6356">Tip: Picking two unrelated sessions creates a comparison, but auto-parsed tokens require prompts to match the selected Prompt set.</text>
+</svg>

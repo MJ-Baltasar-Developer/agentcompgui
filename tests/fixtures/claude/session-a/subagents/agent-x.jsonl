@@ -1,0 +1,2 @@
+{"type":"user","uuid":"s1","promptId":"p2","isSidechain":true,"agentId":"x","timestamp":"2026-01-01T10:01:10.000Z","message":{"role":"user","content":"sub task"}}
+{"type":"assistant","uuid":"s2","isSidechain":true,"agentId":"x","timestamp":"2026-01-01T10:01:20.000Z","message":{"id":"msg_sub1","model":"claude-sonnet-5-5","content":[{"type":"text"}],"usage":{"input_tokens":40,"cache_creation_input_tokens":5,"cache_read_input_tokens":500,"output_tokens":60,"output_tokens_details":{"thinking_tokens":5}}}}

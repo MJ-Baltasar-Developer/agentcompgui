@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <!-- App background -->
+  <rect width="960" height="560" fill="#F6F2E9"/>
+
+  <!-- Top Section: Runs / Sessions -> Paste numbers instead (session totals only) -->
+  <rect x="20" y="16" width="920" height="248" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="36" y="42" font-size="15" font-weight="700" fill="#24201A">1. In Runs / Sessions → Paste numbers instead (per agent)</text>
+
+  <rect x="36" y="56" width="14" height="14" rx="2" fill="#2C5FA8"/>
+  <text x="40" y="67" font-size="11" fill="#FFFFFF">✓</text>
+  <text x="56" y="68" font-size="12" font-weight="600" fill="#24201A">Paste numbers instead</text>
+  <text x="210" y="68" font-size="11.5" fill="#A8660C">⚠ Pasted numbers replace this agent's run in this comparison.</text>
+
+  <text x="36" y="94" font-size="12" fill="#6C6356">○ running totals   ○ per-prompt numbers</text>
+  <rect x="296" y="82" width="14" height="14" rx="2" fill="#2C5FA8"/>
+  <text x="300" y="93" font-size="11" fill="#FFFFFF">✓</text>
+  <text x="316" y="94" font-size="12" font-weight="700" fill="#24201A">session totals only</text>
+
+  <!-- Paste Grid -->
+  <text x="40" y="122" font-size="11.5" font-weight="700" fill="#24201A">Prompt</text>
+  <text x="170" y="122" font-size="11.5" font-weight="700" fill="#24201A">Input</text>
+  <text x="275" y="122" font-size="11.5" font-weight="700" fill="#24201A">Output</text>
+  <text x="380" y="122" font-size="11.5" font-weight="700" fill="#24201A">Context used</text>
+
+  <text x="40" y="150" font-size="12" fill="#24201A">Whole session</text>
+  <rect x="170" y="133" width="90" height="24" rx="4" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="178" y="150" font-size="12" fill="#24201A">42500</text>
+  <rect x="275" y="133" width="90" height="24" rx="4" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="283" y="150" font-size="12" fill="#24201A">3120</text>
+  <rect x="380" y="133" width="90" height="24" rx="4" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="388" y="150" font-size="12" fill="#24201A">28400</text>
+
+  <rect x="36" y="172" width="140" height="26" rx="5" fill="#2C5FA8"/>
+  <text x="49" y="189" font-size="12" font-weight="600" fill="#FFFFFF">Use pasted numbers</text>
+
+  <!-- Verification checkboxes -->
+  <rect x="200" y="178" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="220" y="190" font-size="11.5" fill="#24201A">I ran this on Medium</text>
+  <rect x="370" y="178" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#B8AD9C"/>
+  <text x="390" y="190" font-size="11.5" fill="#24201A">I ran this on Gemini 4 Neon (or Claude Opus 5.5)</text>
+
+  <text x="36" y="226" font-size="11" fill="#6C6356">Blank cell = missing (not 0). Both Input and Output are needed to compute a total; otherwise the row is "not reported (partial)".</text>
+  <text x="36" y="244" font-size="11" fill="#6C6356">Repeat for the second agent (Claude Code) in the same comparison.</text>
+
+  <!-- Bottom Section: Resulting Analytics -->
+  <rect x="20" y="280" width="920" height="264" rx="8" fill="#FDFAF4" stroke="#D6CDBE"/>
+  <text x="36" y="306" font-size="15" font-weight="700" fill="#24201A">2. Resulting Analytics (My comparison)</text>
+
+  <!-- Table -->
+  <rect x="36" y="320" width="480" height="92" rx="6" fill="#F1ECE1" stroke="#D6CDBE"/>
+  <text x="48" y="340" font-size="11" font-weight="700" fill="#24201A">Prompt</text>
+  <text x="136" y="340" font-size="11" font-weight="700" fill="#24201A">Agent</text>
+  <text x="236" y="340" font-size="11" font-weight="700" fill="#24201A">Input</text>
+  <text x="304" y="340" font-size="11" font-weight="700" fill="#24201A">Output</text>
+  <text x="368" y="340" font-size="11" font-weight="700" fill="#24201A">Context</text>
+  <text x="440" y="340" font-size="11" font-weight="700" fill="#24201A">Source</text>
+  <line x1="42" y1="348" x2="508" y2="348" stroke="#D6CDBE"/>
+
+  <text x="48" y="368" font-size="11.5" fill="#24201A">session total</text>
+  <text x="136" y="368" font-size="11.5" fill="#2C5FA8" font-weight="600">Antigravity</text>
+  <text x="236" y="368" font-size="11.5" fill="#24201A">42500</text>
+  <text x="304" y="368" font-size="11.5" fill="#24201A">3120</text>
+  <text x="368" y="368" font-size="11.5" fill="#24201A">28400</text>
+  <rect x="440" y="356" width="48" height="16" rx="8" fill="#E4EDFA"/>
+  <text x="448" y="368" font-size="10" font-weight="600" fill="#2C5FA8">pasted</text>
+
+  <text x="48" y="394" font-size="11.5" fill="#24201A">session total</text>
+  <text x="136" y="394" font-size="11.5" fill="#C65D3B" font-weight="600">Claude Code</text>
+  <text x="236" y="394" font-size="11.5" fill="#24201A">61200</text>
+  <text x="304" y="394" font-size="11.5" fill="#24201A">4890</text>
+  <text x="368" y="394" font-size="11.5" fill="#24201A">39100</text>
+  <rect x="440" y="382" width="48" height="16" rx="8" fill="#E4EDFA"/>
+  <text x="448" y="394" font-size="10" font-weight="600" fill="#2C5FA8">pasted</text>
+
+  <text x="36" y="434" font-size="11" fill="#6C6356">Note: In "All testers" mode, pasted runs are excluded unless you tick "Include runs with ⚠" or confirm both model &amp; effort checkboxes.</text>
+
+  <!-- 2D Bar Chart Mockup -->
+  <rect x="536" y="320" width="388" height="206" rx="6" fill="#FFFFFF" stroke="#D6CDBE"/>
+  <text x="552" y="340" font-size="12" font-weight="700" fill="#24201A">Tokens per prompt (total)</text>
+  <line x1="576" y1="356" x2="576" y2="496" stroke="#B8AD9C"/>
+  <line x1="576" y1="496" x2="904" y2="496" stroke="#B8AD9C"/>
+
+  <!-- Bars -->
+  <rect x="660" y="404" width="46" height="92" fill="#2C5FA8"/>
+  <text x="683" y="398" text-anchor="middle" font-size="10.5" fill="#2C5FA8" font-weight="600">45,620</text>
+  <rect x="724" y="366" width="46" height="130" fill="#C65D3B"/>
+  <text x="747" y="360" text-anchor="middle" font-size="10.5" fill="#C65D3B" font-weight="600">66,090</text>
+
+  <text x="715" y="514" text-anchor="middle" font-size="11" fill="#6C6356">session</text>
+
+  <!-- Legend -->
+  <rect x="808" y="356" width="10" height="10" fill="#2C5FA8"/>
+  <text x="824" y="365" font-size="10.5" fill="#24201A">Antigravity</text>
+  <rect x="808" y="374" width="10" height="10" fill="#C65D3B"/>
+  <text x="824" y="383" font-size="10.5" fill="#24201A">Claude Code</text>
+</svg>

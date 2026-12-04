@@ -1,0 +1,77 @@
+# Prompt sets for AgentCompGUI. Versioned: a comparison stores the set id.
+
+[[sets]]
+id = "slotbook-v1"
+name = "SlotBook mini project"
+intro = """Seven steps that build a small appointment booking page from an empty folder. Use a NEW empty folder for each agent (one folder for Antigravity, one for Claude Code). Paste the prompts in order, one per message, in the same chat. Wait until the agent finishes before sending the next one. Do not edit files by hand — tell the agent what is wrong instead (keep nudges short)."""
+
+[[sets.prompts]]
+no = 1
+title = "Project setup"
+text = "SlotBook step 1 of 7. Create a new project in this folder called SlotBook: a tiny appointment booking page. Create index.html, style.css and app.js, and link the CSS and JS from index.html. The page should show the title \"SlotBook\" and a short subtitle \"Book a lawyer consultation\". Keep it empty otherwise for now; the next steps add the features. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Opening index.html in a browser shows the title \"SlotBook\" and the subtitle.", "The folder contains index.html, style.css and app.js.", "The browser console shows no errors.", "The page looks tidy (readable font, some spacing), not unstyled default HTML."]
+
+[[sets.prompts]]
+no = 2
+title = "Lawyers and weekly slots"
+text = "SlotBook step 2 of 7. Add 3 fake lawyers with names and a practice area each (for example Family Law, Immigration, Tax). Give every lawyer the same weekly availability: Monday to Friday, 09:00 to 17:00, one-hour slots. Keep this data in app.js as plain data. Show a list of the lawyers on the page and let the user select one. Do not draw the schedule yet; just show the selected lawyer's name and practice area. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Three lawyers are listed with name and practice area.", "Clicking a lawyer selects it and clearly highlights it.", "The selected lawyer's name and practice area are shown.", "The browser console shows no errors."]
+
+[[sets.prompts]]
+no = 3
+title = "Weekly grid"
+text = "SlotBook step 3 of 7. For the selected lawyer, show the current week as a grid with one column per day (Monday to Friday) and one button per one-hour slot (09:00 to 16:00 start times). Show the date in each column header. Switching lawyer redraws the grid. Show Monday–Friday of the current week (on a weekend, the coming week). Do not disable past slots — every slot in the week is bookable. Slots are not clickable for booking yet. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Selecting a lawyer shows a grid with 5 day columns, each with a dated header.", "Each column has hourly slots from 09:00 to 16:00.", "Switching to another lawyer redraws the grid without errors.", "The grid stays readable and aligned on a normal laptop window."]
+
+[[sets.prompts]]
+no = 4
+title = "Book a slot"
+text = "SlotBook step 4 of 7. Let the user click a free slot to book it. Ask for name and email in a simple form (inline or a dialog). On confirm, mark the slot as taken for that lawyer, show it visibly different (and not clickable), and show a confirmation message with the lawyer, date and time. Keep bookings in memory only for now. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Clicking a free slot opens a form asking for name and email.", "After confirming, that slot looks taken and cannot be clicked again.", "A confirmation message shows lawyer, date and time.", "The same time with a different lawyer is still free."]
+
+[[sets.prompts]]
+no = 5
+title = "Cancel a booking"
+text = "SlotBook step 5 of 7. Add a \"My bookings\" list that shows every booking made in this session (lawyer, date, time, name). Each entry has a Cancel button. Cancelling removes the booking from the list and frees the slot in the grid again, so it can be booked again. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Book a slot, then it appears in My bookings.", "Clicking Cancel removes it from the list.", "The slot in the grid becomes free again immediately.", "The freed slot can be booked again."]
+
+[[sets.prompts]]
+no = 6
+title = "Validation and tests"
+text = "SlotBook step 6 of 7. Add validation: name and email are required, the email must look valid (contains @ and a dot after it), and the same lawyer slot can never be booked twice, even if the code tries. Show clear error messages next to the form fields and do not book on error. Put the booking rules in a separate rules.js (plain functions, no DOM access) that is loaded by both index.html and tests.html via ordinary <script> tags. Add a simple test page tests.html (no test framework) that runs a handful of checks on them and prints PASS or FAIL for each. Cover at least: empty name, invalid email, valid booking, double booking rejected, cancel frees the slot. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["Submitting with an empty name or email shows an error and books nothing.", "An email like \"abc\" is rejected; \"a@b.co\" is accepted.", "The taken slot cannot be clicked, and tests.html shows the double-booking check passing.", "Opening tests.html shows at least 5 checks, all PASS."]
+
+[[sets.prompts]]
+no = 7
+title = "Polish, mobile and README"
+text = "SlotBook step 7 of 7. Polish the whole app: consistent colours and spacing, clear focus and hover states, and a layout that works on a phone-width screen (around 375px wide) with no horizontal scrolling. Write a README.md that explains what SlotBook is, how to open it, how to run tests.html, and the project file list. Do not add any new features. Plain HTML, CSS and JavaScript only — no frameworks, no build tools, no packages. Build on what already exists in this folder. It must work by opening index.html directly in a browser — no server, no ES modules (no type=\"module\", no import/export)."
+good_result = ["At about 375px window width the page has no horizontal scrollbar and slots are tappable.", "Buttons and inputs show visible hover and keyboard focus states.", "README.md exists and explains how to open the app and run tests.html.", "All earlier features (select, book, cancel, validation) still work and tests.html still passes."]
+
+[[sets]]
+id = "onboarding-v1"
+name = "Dual-Agent Onboarding Starter"
+intro = """Four guided starter exercises for developers who already know one agent (Claude Code or Antigravity) and are trying the other for the first time. Run the same 4 prompts in a fresh session of each agent on any practice repo, then inspect token burn, cache reuse, and context growth side-by-side."""
+
+[[sets.prompts]]
+no = 1
+title = "Explore & map an unfamiliar repo"
+text = "Onboarding step 1 of 4. Explore this repository and give me a concise map: tech stack, entrypoints, how tests are run, and the 3 files a newcomer should read first. Read-only — do not edit any files."
+good_result = ["Identifies the real tech stack and entrypoints.", "States the exact test command from the repo.", "Names 3 concrete files with why each matters.", "Does not modify any files."]
+
+[[sets.prompts]]
+no = 2
+title = "Plan before coding"
+text = "Onboarding step 2 of 4. Propose a step-by-step plan (without editing files yet) to add a small `--version` or health-check option to this project: files to touch, edge cases, and how you will test it."
+good_result = ["Lists exact files to edit.", "Includes at least one concrete edge case.", "Describes how the change will be verified.", "Does not edit files before approval."]
+
+[[sets.prompts]]
+no = 3
+title = "Test-first small change"
+text = "Onboarding step 3 of 4. Using a test-first workflow, write a small failing unit test for a helper or edge case in this repo, run it to confirm it fails (or verify the new test target), implement the minimal fix/feature, and run the test suite to confirm it passes."
+good_result = ["Test is written before or alongside the minimal implementation.", "Test command is actually run and output is observed.", "Existing tests continue to pass."]
+
+[[sets.prompts]]
+no = 4
+title = "Context check & handoff summary"
+text = "Onboarding step 4 of 4. Write a concise handoff summary for this session (Goal, Done, Left, Files, Next step) and report how much context/token budget was used so far."
+good_result = ["Includes Goal, Done, Left, Files, and Next step.", "Accurately lists only files actually changed or read.", "Helps a teammate or fresh session resume cleanly."]
